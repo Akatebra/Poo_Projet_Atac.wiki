@@ -6,3 +6,5 @@ Un plugin (ou module d'extension) est un petit composant logiciel que l'on ajout
 Dans le logiciel de cartographie QGIS, un plugin (souvent appelé extension en français) sert à ajouter des outils géographiques spécifiques.
 
 **Rôle** : Il permet d'importer des fonds de carte en ligne, d'interroger des bases de données ou de réaliser des analyses statistiques et graphiques.
+
+Une isochrone est une courbe qui relie tous les points accessibles en un temps donné depuis un centre (par exemple : "toutes les zones à moins de 15 minutes à pied de la gare").
