@@ -7,4 +7,4 @@ Dans le logiciel de cartographie QGIS, un plugin (souvent appelé extension en f
 
 **Rôle** : Il permet d'importer des fonds de carte en ligne, d'interroger des bases de données ou de réaliser des analyses statistiques et graphiques.
 
-Une isochrone est une courbe qui relie tous les points accessibles en un temps donné depuis un centre (par exemple : "toutes les zones à moins de 15 minutes à pied de la gare").
+Une isochrone est une courbe qui relie tous les points accessibles en un temps donné depuis un point sélectionné (par exemple : "toutes les zones à moins de 15 minutes à pied de la gare").
