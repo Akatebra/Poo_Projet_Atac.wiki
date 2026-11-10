@@ -9,4 +9,5 @@ Dans le logiciel de cartographie QGIS, un plugin (souvent appelé extension en f
 
 Une isochrone est une courbe qui relie tous les points accessibles en un temps donné depuis un point sélectionné (par exemple : "toutes les zones à moins de 15 minutes à pied de la gare").
 
-La version du QGIS installe : ![alt](C:\Users\Ange\Downloads\capture1)
+La version du QGIS installe : 
+<img width="695" height="368" alt="Version_QGIS" src="https://github.com/user-attachments/assets/5ea895e9-7643-43db-8f07-ac0ef5997771" />
